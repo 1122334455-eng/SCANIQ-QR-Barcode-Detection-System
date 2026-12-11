@@ -1,12 +1,22 @@
 # SCANIQ – Intelligent QR & Barcode Detection System
 
-A hybrid Python and React-based application for detecting, decoding, and managing QR codes and barcodes through image uploads and live camera scanning.
+<p align="center">
+  <strong>A Computer Vision-Based QR Code & Barcode Scanning Platform</strong>
+</p>
 
-## Overview
+<p align="center">
+  Python • OpenCV • ZXing-C++ • Flask • React • Vite
+</p>
 
-SCANIQ is an intelligent scanning system that combines computer vision, multi-format barcode detection, a Python Flask backend, and a modern React dashboard.
+---
 
-The system supports image-based scanning and real-time camera scanning, with detection history and analytics.
+## About the Project
+
+**SCANIQ** is an intelligent QR code and barcode detection system built using Python, Computer Vision, and modern web technologies.
+
+It combines a Python-based detection engine with a Flask REST API and a React-powered dashboard to provide image-based scanning, live camera scanning, detection history, and analytics.
+
+The system is designed to detect and decode multiple QR codes and barcode formats efficiently.
 
 ## Key Features
 
@@ -14,41 +24,31 @@ The system supports image-based scanning and real-time camera scanning, with det
 - Barcode Detection and Decoding
 - Multi-Code Detection
 - Image Upload and Scanning
-- Live Camera Scanning
+- Real-Time Camera Scanning
 - OpenCV and ZXing-C++ Integration
 - Duplicate Detection Prevention
-- Audio Alerts
-- CSV-Based Detection History
-- Scan History and Analytics Dashboard
-- CSV, Excel, and PDF Export Support
+- Audio Detection Alerts
+- CSV-Based Scan History
+- Interactive React Dashboard
+- Scan Analytics
+- CSV, Excel, and PDF Export
 
 ## Technology Stack
 
-### Backend
-- Python
-- Flask
-- OpenCV
-- ZXing-C++
-- Pandas
-- NumPy
+| Category | Technologies |
+|---|---|
+| Programming Language | Python, JavaScript |
+| Computer Vision | OpenCV |
+| Barcode Engine | ZXing-C++ |
+| Backend | Flask |
+| Frontend | React, Vite |
+| UI & Animation | CSS, Framer Motion, Lucide React |
+| Data Export | CSV, OpenPyXL, ReportLab |
 
-### Frontend
-- React
-- Vite
-- JavaScript
-- CSS
-- Framer Motion
-- Lucide React
-
-### Data Management
-- CSV
-- OpenPyXL
-- ReportLab
-
-## Project Structure
+## Project Architecture
 
 ```text
-SCANIQ-QR-Barcode-Detection-System/
+SCANIQ/
 │
 ├── src/
 │   ├── qr/
@@ -61,7 +61,6 @@ SCANIQ-QR-Barcode-Detection-System/
 │
 ├── dataset/
 ├── tests/
-├── dashboard/
 ├── output/
 │
 ├── backend_api.py
@@ -71,7 +70,7 @@ SCANIQ-QR-Barcode-Detection-System/
 └── README.md
 ```
 
-## Installation and Setup
+## Installation Guide
 
 ### 1. Clone the Repository
 
@@ -80,13 +79,13 @@ git clone https://github.com/YOUR_USERNAME/SCANIQ-QR-Barcode-Detection-System.gi
 cd SCANIQ-QR-Barcode-Detection-System
 ```
 
-### 2. Create a Python Virtual Environment
+### 2. Create Virtual Environment
 
 ```bash
 python -m venv venv
 ```
 
-Activate it on Windows:
+Activate on Windows:
 
 ```bash
 venv\Scripts\activate
@@ -98,13 +97,13 @@ venv\Scripts\activate
 pip install -r requirements.txt
 ```
 
-### 4. Start the Python Backend
+### 4. Start Python Backend
 
 ```bash
 python backend_api.py
 ```
 
-Backend address:
+Backend:
 
 ```text
 http://127.0.0.1:5000
@@ -119,13 +118,13 @@ cd frontend
 npm install
 ```
 
-### 6. Start the React Dashboard
+### 6. Run React Dashboard
 
 ```bash
 npm run dev
 ```
 
-Open the Vite development URL shown in your terminal, usually:
+Open the local URL provided by Vite, usually:
 
 ```text
 http://localhost:5173
@@ -133,45 +132,47 @@ http://localhost:5173
 
 ## API Endpoints
 
-| Endpoint | Description |
+| Endpoint | Function |
 |---|---|
-| `/api/health` | Backend health status |
-| `/api/scan/image` | Scan uploaded images |
-| `/api/scan/live` | Process live camera frames |
-| `/api/history` | Retrieve scan history |
-| `/api/analytics` | Retrieve scan analytics |
-| `/api/export/csv` | Export scan history as CSV |
-| `/api/export/excel` | Export scan history as Excel |
-| `/api/export/pdf` | Export scan history as PDF |
+| `/api/health` | Backend health check |
+| `/api/scan/image` | Image scanning |
+| `/api/scan/live` | Live camera scanning |
+| `/api/history` | Detection history |
+| `/api/analytics` | Scan analytics |
+| `/api/export/csv` | CSV export |
+| `/api/export/excel` | Excel export |
+| `/api/export/pdf` | PDF export |
 
 ## Detection Workflow
 
-1. Capture an image or camera frame.
-2. Send the image to the Python backend.
-3. Process the image using OpenCV and ZXing-C++.
+1. Capture or upload an image.
+2. Send the image to the Flask backend.
+3. Process it using OpenCV and ZXing-C++.
 4. Detect and decode QR codes and barcodes.
-5. Display detection results in the React dashboard.
-6. Save scan events in detection history.
-7. View analytics and export scan records.
+5. Display results in the React dashboard.
+6. Store scan events in detection history.
+7. Review analytics and export records.
 
-## Project Information
+## Project Category
 
-**Project Name:** SCANIQ – Intelligent QR & Barcode Detection System
-
-**Category:** Artificial Intelligence / Computer Vision
-
-**Backend:** Python and Flask
-
-**Frontend:** React and Vite
+Artificial Intelligence | Computer Vision | Image Processing | Full-Stack Development
 
 ## Future Improvements
 
-- Enhanced multi-code detection.
+- Enhanced multi-code recognition.
 - Improved real-time scanning performance.
 - Additional barcode format support.
-- Advanced detection analytics.
+- Advanced analytics and reporting.
 - Production deployment.
+
+## Author
+
+**Sharif Ullah**
+
+GitHub: https://github.com/1122334455-eng
+
+LinkedIn: https://linkedin.com/in/sharif-khan016564327
 
 ## License
 
-This project is available for educational and research purposes. A formal license can be added when the project owner selects one.
+A formal open-source license will be added when selected by the project owner.
